@@ -1,7 +1,3 @@
-# mariadb
-
-Here is an **improved GitHub `README.md`** with additional steps for **creating a database, using it, creating a table, and inserting data**. This will make your repo look more complete and practical.
-
 ---
 
 # 📦 Install MariaDB on CentOS
